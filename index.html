@@ -1,13 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>OGGY</title>
-    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
-  </head>
-  <body class="p-4">
-    <h1 class="text-primary">Hello OGGY</h1>
-    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My ATM</title>
+  <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+  <div class="container py-5" style="max-width: 480px;">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h1 class="h4 mb-2">ATM Machine</h1>
+        <p class="text-muted mb-3">Balance: $<span id="balance-text">5000</span></p>
+
+        <label for="amount" class="form-label">Withdraw Amount:</label>
+        <input type="number" id="amount" class="form-control mb-3" min="1" step="1" placeholder="186">
+
+        <button type="button" class="btn btn-dark w-100" onclick="withdraw()">Withdraw</button>
+
+        <div id="result" class="alert alert-secondary mt-3 mb-0">Ready.</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
 </html>
